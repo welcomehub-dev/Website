@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Download Welcome Hub</title>
-    <meta name="description" content="Download Welcome Hub for Windows. Explore your computer with a modern, convenient hub.">
+    <meta name="description" content="Download Welcome Hub 1.0.0 and Welcome Hub Enterprise 1.0.0-ep for Windows.">
 
     <style>
         * {
@@ -137,6 +137,11 @@
             box-shadow: 0 25px 80px rgba(0,0,0,.22);
         }
 
+        .enterprise-card {
+            border-color: rgba(105,160,255,.35);
+            box-shadow: 0 25px 80px rgba(55,120,255,.12);
+        }
+
         .app-info {
             display: flex;
             align-items: center;
@@ -168,7 +173,7 @@
         }
 
         .version {
-            color: #9bc4ff;
+            color: #9bc4ff !important;
         }
 
         .download-button {
@@ -366,20 +371,22 @@
 
         <div class="nav-links">
             <a href="index.html">Home</a>
-            <a href="downloads.html">Downloads</a>
+            <a href="download.html">Download</a>
         </div>
     </nav>
 
     <main class="container">
 
         <section class="hero">
-            <div class="badge">✦ Official Release</div>
+            <div class="badge">✦ Official Downloads</div>
             <h1>Meet your new<br><span class="gradient">Windows Hub.</span></h1>
             <p>
                 A simple, modern place to access your apps, explore your computer,
                 and personalize your Windows experience.
             </p>
         </section>
+
+        <!-- WELCOME HUB STANDARD -->
 
         <section class="download-card">
 
@@ -392,16 +399,14 @@
                 </div>
             </div>
 
-            <!-- REPLACE THE LINK BELOW WITH YOUR ACTUAL GITHUB EXE DOWNLOAD URL -->
             <a class="download-button"
-               href="https://github.com/welcomehub-dev/welhub.repo/releases/download/1.0.0/WelcomeHub.exe"
-               download>
+               href="https://github.com/welcomehub-dev/welhub.repo/releases/download/1.0.0/WelcomeHub.exe">
                 <span class="download-icon">↓</span>
                 Download Welcome Hub
             </a>
 
             <p class="download-note">
-                Download the official Windows executable.
+                Official Windows executable.
             </p>
 
             <div class="details">
@@ -423,8 +428,50 @@
 
         </section>
 
+        <!-- WELCOME HUB ENTERPRISE -->
+
+        <section class="download-card enterprise-card">
+
+            <div class="app-info">
+                <div class="app-logo">✦</div>
+                <div>
+                    <h2>Welcome Hub Enterprise</h2>
+                    <p>Advanced Windows productivity hub</p>
+                    <p class="version">Version 1.0.0-ep · Enterprise release</p>
+                </div>
+            </div>
+
+            <a class="download-button"
+               href="https://github.com/welcomehub-dev/welhub.repo/releases/download/1.0.0-ep/WelcomeHubEnterpriseSetup.exe">
+                <span class="download-icon">↓</span>
+                Download Enterprise
+            </a>
+
+            <p class="download-note">
+                Official Windows installer · No separate Python installation required.
+            </p>
+
+            <div class="details">
+                <div class="detail">
+                    <div class="detail-label">Version</div>
+                    <div class="detail-value">1.0.0-ep</div>
+                </div>
+
+                <div class="detail">
+                    <div class="detail-label">Platform</div>
+                    <div class="detail-value">Windows 10 / 11</div>
+                </div>
+
+                <div class="detail">
+                    <div class="detail-label">Architecture</div>
+                    <div class="detail-value">64-bit</div>
+                </div>
+            </div>
+
+        </section>
+
         <section class="section">
-            <h2>Getting started</h2>
+            <h2>Getting started with Welcome Hub</h2>
 
             <div class="steps">
 
@@ -432,20 +479,28 @@
                     <div class="step-number">1</div>
                     <div>
                         <h3>Download the app</h3>
-                        <p>Click the download button above to download WelcomeHub.exe.</p>
+                        <p>Choose the Welcome Hub edition you want and click its download button.</p>
                     </div>
                 </div>
 
                 <div class="step">
                     <div class="step-number">2</div>
                     <div>
-                        <h3>Open the file</h3>
-                        <p>Find the downloaded file and open it to launch Welcome Hub.</p>
+                        <h3>Open the downloaded file</h3>
+                        <p>For the standard edition, open WelcomeHub.exe. For Enterprise, run the setup installer.</p>
                     </div>
                 </div>
 
                 <div class="step">
                     <div class="step-number">3</div>
+                    <div>
+                        <h3>Install Enterprise if selected</h3>
+                        <p>Follow the setup wizard and choose your installation folder.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
                     <div>
                         <h3>Start exploring</h3>
                         <p>Discover your apps, open useful Windows tools, and customize your experience.</p>
@@ -456,13 +511,30 @@
         </section>
 
         <section class="section">
+            <h2>Enterprise features</h2>
+
+            <div class="requirements">
+                <ul>
+                    <li><span class="check">✓</span> Home dashboard and App Library</li>
+                    <li><span class="check">✓</span> Explore Windows tools and locations</li>
+                    <li><span class="check">✓</span> Gallery for photos, videos and documents</li>
+                    <li><span class="check">✓</span> Speed Booster for CPU and RAM monitoring</li>
+                    <li><span class="check">✓</span> Storage Booster</li>
+                    <li><span class="check">✓</span> Windows default-app integration</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
             <h2>System requirements</h2>
 
             <div class="requirements">
                 <ul>
-                    <li><span class="check">✓</span> Windows 10 or later</li>
-                    <li><span class="check">✓</span> A Windows PC</li>
+                    <li><span class="check">✓</span> Windows 10 or later for standard Welcome Hub</li>
+                    <li><span class="check">✓</span> Windows 10 or Windows 11 for Enterprise</li>
+                    <li><span class="check">✓</span> 64-bit Windows PC for Enterprise</li>
                     <li><span class="check">✓</span> Internet connection for downloading</li>
+                    <li><span class="check">✓</span> No separate Python or psutil installation required for Enterprise</li>
                 </ul>
             </div>
         </section>

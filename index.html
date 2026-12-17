@@ -4,22 +4,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#080f20">
+    <meta name="theme-color" content="#176b43">
 
-    <title>Welcome Hub — Discover More</title>
+    <title>WelcomeHub — Christmas Edition 2026</title>
 
-    <meta name="description" content="Explore Welcome Hub, a new way to experience Windows.">
+    <meta name="description" content="Celebrate Christmas with WelcomeHub! Discover a magical Windows experience.">
 
-    <!-- Google Search Console Verification -->
-    <meta name="google-site-verification" content="xNg0fStmvsP91TuonCFT-gCZMOtsV2dGL8PJlvCez9Q" />
+    <meta name="google-site-verification" content="xNg0fStmvsP91TuonCFT-gCZMOtsV2dGL8PJlvCez9Q">
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* CHRISTMAS HOMEPAGE ADDITIONS */
+
+        .christmas-banner {
+            position: relative;
+            z-index: 2;
+            padding: 12px;
+            text-align: center;
+            color: #fff3d4;
+            background: rgba(130, 35, 48, 0.65);
+            border-bottom: 1px solid #ffffff25;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+
+        .christmas-decoration {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+            z-index: 0;
+            font-size: clamp(35px, 6vw, 75px);
+            filter: drop-shadow(0 5px 15px #00000035);
+            animation: decorationFloat 5s ease-in-out infinite;
+        }
+
+        .tree-left {
+            left: 4%;
+            top: 42%;
+        }
+
+        .tree-right {
+            right: 4%;
+            top: 48%;
+            animation-delay: 1s;
+        }
+
+        @keyframes decorationFloat {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        .santa-scene {
+            width: min(100%, 650px);
+            margin: 55px auto 0;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+            border: 1px solid #ffffff30;
+            border-radius: 22px;
+            box-shadow: 0 15px 50px #00000025;
+        }
+
+        .santa-scene img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .gingerbread-section {
+            position: relative;
+            z-index: 1;
+            padding: 70px 20px;
+            text-align: center;
+            background: rgba(92, 35, 37, 0.35);
+            backdrop-filter: blur(15px);
+            border-top: 1px solid #ffffff20;
+        }
+
+        .gingerbread-section h2 {
+            font-size: 32px;
+            color: #ffe4a9;
+        }
+
+        .gingerbread-section p {
+            color: #f0e5dc;
+            line-height: 1.8;
+            margin-top: 12px;
+        }
+
+        .gingerbread-image {
+            width: min(100%, 550px);
+            margin: 30px auto 0;
+            display: block;
+            border-radius: 20px;
+            border: 1px solid #ffffff30;
+            box-shadow: 0 12px 35px #00000030;
+        }
+
+        .christmas-tag {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 8px 16px;
+            border-radius: 30px;
+            color: #ffe4a9;
+            background: #ffffff15;
+            border: 1px solid #f5d58a55;
+        }
+
+        @media (max-width: 750px) {
+            .tree-left {
+                left: 1%;
+                top: 20%;
+            }
+
+            .tree-right {
+                right: 1%;
+                top: 75%;
+            }
+
+            .christmas-decoration {
+                font-size: 35px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
+<div class="christmas-banner">
+    🎄 WELCOMEHUB CHRISTMAS EDITION 2026 · MERRY CHRISTMAS! 🎅
+</div>
+
 <header class="navbar">
-    <a href="index.html" class="logo">WHApp<span>.</span></a>
+
+    <a href="index.html" class="logo">WHApp<span>✦</span></a>
 
     <nav>
         <a href="index.html">Home</a>
@@ -31,25 +154,37 @@
     </nav>
 
     <a href="download.html" class="nav-button">Download ↗</a>
+
 </header>
 
 <main>
+
     <section class="hero">
+
+        <div class="christmas-decoration tree-left">🎄</div>
+        <div class="christmas-decoration tree-right">🎄</div>
+
+        <div class="christmas-tag">
+            ✨ A special Christmas celebration
+        </div>
+
         <div class="announcement">
-            ✦ Introducing a new Windows experience
+            🎅 Christmas Edition 2026 is here!
         </div>
 
         <h1>
             Your Windows.<br>
-            <span>Your experience.</span>
+            <span>Your Christmas.</span>
         </h1>
 
         <p>
-            Explore, personalize, and discover your computer
+            Celebrate the season with WelcomeHub.
+            Discover, personalize, and explore your computer
             with a beautiful and convenient experience.
         </p>
 
         <div class="hero-actions">
+
             <a href="download.html" class="primary-button">
                 Download now →
             </a>
@@ -57,24 +192,65 @@
             <a href="features.html" class="secondary-button">
                 Explore features
             </a>
+
         </div>
 
         <div class="hero-info">
-            Made for Windows · Simple · Beautiful
+            🎄 Made for Windows · Simple · Beautiful · Festive
         </div>
+
+        <div class="santa-scene">
+            <img
+                src="https://images.unsplash.com/photo-1482517967863-00e15c9b44be?w=1200"
+                alt="Beautiful Christmas decorations and festive lights"
+                loading="lazy"
+            >
+        </div>
+
     </section>
 
     <section class="intro">
+
+        <div class="christmas-tag">
+            ✨ The magic of WelcomeHub
+        </div>
+
         <h2>Everything in one place.</h2>
+
         <p>
             Discover useful tools, explore your applications,
             and make Windows feel more like yours.
+            This Christmas, experience something special.
         </p>
+
     </section>
+
+    <section class="gingerbread-section">
+
+        <div class="christmas-tag">
+            🍪 A little Christmas sweetness
+        </div>
+
+        <h2>Made with Christmas magic.</h2>
+
+        <p>
+            Gingerbread, glowing lights, snowy evenings
+            and the wonderful feeling of Christmas.
+        </p>
+
+        <img
+            class="gingerbread-image"
+            src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=1000"
+            alt="Festive Christmas gingerbread decorations"
+            loading="lazy"
+        >
+
+    </section>
+
 </main>
 
 <footer>
-    <p>© 2026 WHApp. All rights reserved.</p>
+    <p>🎄 © 2026 WHApp. All rights reserved. Merry Christmas! 🎅</p>
 </footer>
 
 <script src="script.js"></script>

@@ -15,21 +15,22 @@
 }
 
 :root {
-    --bg: #0b1020;
-    --surface: rgba(255,255,255,.055);
-    --border: rgba(255,255,255,.1);
-    --text: #f4f7ff;
-    --muted: #a5b2ca;
-    --blue: #66aaff;
+    --green: #123d2b;
+    --red: #7d202b;
+    --gold: #f3cf83;
+    --cream: #fff7e8;
+    --muted: #e4d8c6;
+    --surface: rgba(255,255,255,.09);
+    --border: rgba(255,255,255,.17);
 }
 
 body {
     min-height: 100vh;
     background:
-        radial-gradient(ellipse at 15% 10%, rgba(42,105,220,.2), transparent 45%),
-        radial-gradient(ellipse at 85% 75%, rgba(100,65,220,.14), transparent 45%),
-        var(--bg);
-    color: var(--text);
+        radial-gradient(ellipse at 12% 8%, rgba(35,130,77,.55), transparent 45%),
+        radial-gradient(ellipse at 88% 75%, rgba(170,38,48,.45), transparent 45%),
+        linear-gradient(135deg, #102f23, #174b32 48%, #641e2a);
+    color: var(--cream);
     font-family: "Segoe UI", Arial, sans-serif;
     line-height: 1.6;
 }
@@ -62,7 +63,8 @@ a {
     width: 42px;
     height: 42px;
     border-radius: 13px;
-    background: linear-gradient(135deg,#77c8ff,#3977ff);
+    background: linear-gradient(135deg, #f8df9b, #dcae55);
+    color: #542b19;
     display: grid;
     place-items: center;
     font-size: 23px;
@@ -76,13 +78,27 @@ a {
 }
 
 .nav-links a:hover {
-    color: white;
+    color: var(--gold);
 }
 
 .container {
     max-width: 950px;
     margin: auto;
-    padding: 65px 24px 90px;
+    padding: 55px 24px 90px;
+}
+
+.christmas-banner {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 11px 20px;
+    text-align: center;
+    color: #ffe8ad;
+    background: rgba(120, 25, 37, .55);
+    border-top: 1px solid rgba(255,255,255,.12);
+    border-bottom: 1px solid rgba(255,255,255,.12);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
 }
 
 .hero {
@@ -93,10 +109,10 @@ a {
 .badge {
     display: inline-block;
     padding: 7px 16px;
-    border: 1px solid rgba(105,160,255,.25);
-    background: rgba(70,130,255,.12);
+    border: 1px solid rgba(243,207,131,.35);
+    background: rgba(243,207,131,.12);
     border-radius: 50px;
-    color: #9bc4ff;
+    color: var(--gold);
     font-size: 13px;
     margin-bottom: 23px;
 }
@@ -109,7 +125,7 @@ h1 {
 }
 
 .gradient {
-    background: linear-gradient(90deg,#9bd5ff,#72a1ff,#b5a1ff);
+    background: linear-gradient(90deg, #ffe6a5, #e6b85f, #fff1cf);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -127,7 +143,7 @@ h1 {
     border: 1px solid var(--border);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    box-shadow: 0 20px 65px rgba(0,0,0,.18);
+    box-shadow: 0 20px 65px rgba(0,0,0,.2);
 }
 
 .latest-top {
@@ -144,9 +160,9 @@ h1 {
 }
 
 .status {
-    color: #91c7ff;
-    background: rgba(75,140,255,.14);
-    border: 1px solid rgba(100,160,255,.2);
+    color: #c8f2d3;
+    background: rgba(70,170,100,.18);
+    border: 1px solid rgba(130,220,150,.25);
     padding: 6px 13px;
     border-radius: 50px;
     font-size: 12px;
@@ -173,6 +189,7 @@ h1 {
 .release-section h3 {
     font-size: 16px;
     margin-bottom: 12px;
+    color: var(--gold);
 }
 
 .release-section ul {
@@ -189,23 +206,36 @@ h1 {
 }
 
 .bullet {
-    color: #83baff;
+    color: var(--gold);
     font-weight: 700;
+}
+
+.download-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
 }
 
 .download-button {
     display: inline-block;
-    margin-top: 30px;
     padding: 14px 23px;
     border-radius: 13px;
-    background: linear-gradient(135deg,#63b6ff,#3975ff);
-    color: white;
-    font-weight: 700;
-    transition: transform .2s;
+    background: linear-gradient(135deg,#e9c779,#c4933e);
+    color: #402916;
+    font-weight: 800;
+    transition: transform .2s, filter .2s;
 }
 
 .download-button:hover {
     transform: translateY(-3px);
+    filter: brightness(1.08);
+}
+
+.enterprise-button {
+    background: linear-gradient(135deg,#a83a45,#76212e);
+    color: white;
+    border: 1px solid rgba(255,255,255,.2);
 }
 
 .history {
@@ -215,6 +245,7 @@ h1 {
 .history h2 {
     font-size: 27px;
     margin-bottom: 22px;
+    color: var(--gold);
 }
 
 .release {
@@ -242,7 +273,7 @@ h1 {
 
 .release summary::after {
     content: "+";
-    color: #83baff;
+    color: var(--gold);
     font-size: 23px;
 }
 
@@ -261,7 +292,7 @@ h1 {
 }
 
 .release-tag {
-    color: #9bc4ff;
+    color: var(--gold);
     font-size: 13px;
 }
 
@@ -274,7 +305,11 @@ h1 {
 }
 
 .footer a {
-    color: #9bc4ff;
+    color: var(--gold);
+}
+
+.footer a:hover {
+    color: white;
 }
 
 @media(max-width:700px) {
@@ -285,6 +320,7 @@ h1 {
     .nav-links {
         justify-content: center;
         flex-wrap: wrap;
+        gap: 14px;
     }
 
     .container {
@@ -298,15 +334,27 @@ h1 {
     h1 {
         letter-spacing: -1px;
     }
+
+    .download-buttons {
+        flex-direction: column;
+    }
+
+    .download-button {
+        text-align: center;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<div class="christmas-banner">
+    🎄 WELCOMEHUB CHRISTMAS EDITION 2027 · MERRY CHRISTMAS! 🎅
+</div>
+
 <nav class="navbar">
     <a href="index.html" class="brand">
-        <div class="brand-icon">⌂</div>
+        <div class="brand-icon">✦</div>
         Welcome Hub
     </a>
 
@@ -314,15 +362,17 @@ h1 {
         <a href="index.html">Home</a>
         <a href="download.html">Download</a>
         <a href="features.html">Features</a>
-        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
         <a href="updates.html">Updates</a>
+        <a href="faq.html">FAQ</a>
+        <a href="setup.html">Setup</a>
     </div>
 </nav>
 
 <main class="container">
 
     <section class="hero">
-        <div class="badge">✦ What's New?</div>
+        <div class="badge">✦ What's New? 🎁</div>
 
         <h1>
             Always getting<br>
@@ -370,9 +420,17 @@ h1 {
             </ul>
         </div>
 
-        <a href="download.html" class="download-button">
-            Download latest version →
-        </a>
+        <div class="download-buttons">
+            <a href="https://github.com/welcomehub-dev/welhub.repo/releases/download/1.0.0/WelcomeHub.exe"
+               class="download-button">
+                Download Standard →
+            </a>
+
+            <a href="https://github.com/welcomehub-dev/welhub.repo/releases/download/1.0.0-ep/WelcomeHubEnterpriseSetup.exe"
+               class="download-button enterprise-button">
+                Download Enterprise →
+            </a>
+        </div>
 
     </section>
 
@@ -401,15 +459,17 @@ h1 {
 </main>
 
 <footer class="footer">
-    <p>© 2026 Welcome Hub. Built for a better Windows experience.</p>
+    <p>© 2027 Welcome Hub. Built for a better Windows experience.</p>
     <p style="margin-top:10px;">
         <a href="index.html">Home</a> ·
         <a href="download.html">Download</a> ·
         <a href="features.html">Features</a> ·
+        <a href="about.html">About</a> ·
         <a href="faq.html">FAQ</a> ·
         <a href="updates.html">Updates</a>
     </p>
 </footer>
 
+<script src="script.js?v=christmas2027-4"></script>
 </body>
 </html>

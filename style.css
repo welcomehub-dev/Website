@@ -1,23 +1,80 @@
 
+/* =========================================
+   WHApp — CHRISTMAS EDITION 2026
+   WelcomeHub
+========================================= */
+
+:root {
+    --green: #176b43;
+    --deep-green: #0c3828;
+    --red: #a92c3c;
+    --deep-red: #641d30;
+    --gold: #f5d58a;
+    --white: #ffffff;
+    --muted: #e4eee7;
+    --glass: rgba(255, 255, 255, 0.10);
+    --glass-border: rgba(255, 255, 255, 0.20);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background: #080f20;
-    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background:
+        radial-gradient(ellipse at 15% 5%, #36a66b55, transparent 40%),
+        radial-gradient(ellipse at 85% 95%, #d52d4c55, transparent 45%),
+        linear-gradient(
+            165deg,
+            #105638 0%,
+            #12452f 32%,
+            #54283a 68%,
+            #a3263d 100%
+        );
+    background-attachment: fixed;
+    color: var(--white);
     font-family: "Segoe UI", Arial, sans-serif;
 }
 
+/* FESTIVE AMBIENT LIGHT */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(circle at 20% 20%, #f5d58a12, transparent 25%),
+        radial-gradient(circle at 80% 60%, #ffffff0b, transparent 30%);
+}
+
+/* NAVIGATION */
+
 .navbar {
-    height: 82px;
-    padding: 0 8%;
+    position: relative;
+    z-index: 5;
+    min-height: 82px;
+    padding: 15px 8%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid #ffffff15;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    background: rgba(8, 39, 27, 0.42);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid var(--glass-border);
 }
 
 .logo {
@@ -28,7 +85,7 @@ body {
 }
 
 .logo span {
-    color: #438cff;
+    color: var(--gold);
 }
 
 nav {
@@ -37,60 +94,89 @@ nav {
 }
 
 nav a {
-    color: #aab6cc;
+    color: #e0eee4;
     text-decoration: none;
     font-size: 14px;
-    transition: 0.2s;
+    transition: 0.25s ease;
 }
 
 nav a:hover {
-    color: white;
+    color: var(--gold);
+    text-shadow: 0 0 14px #f5d58a99;
 }
+
+/* BUTTONS */
 
 .nav-button,
 .primary-button {
-    background: #2878f0;
-    color: white;
+    background: linear-gradient(135deg, #d6a64f, #f1d38b);
+    color: #263a26;
     text-decoration: none;
     padding: 13px 21px;
-    border-radius: 9px;
-    font-weight: 650;
+    border-radius: 12px;
+    font-weight: 750;
+    box-shadow: 0 5px 25px #e3b65b35;
+    transition: 0.25s ease;
 }
 
+.nav-button:hover,
+.primary-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px #f5d58a77;
+}
+
+/* HERO */
+
 .hero {
+    position: relative;
+    z-index: 1;
     min-height: 680px;
     padding: 110px 20px 80px;
     text-align: center;
+
     display: flex;
     flex-direction: column;
     align-items: center;
+
     background:
-        radial-gradient(ellipse at 50% 35%, #174b9c55, transparent 60%);
+        radial-gradient(
+            ellipse at 50% 35%,
+            #f5d58a20,
+            transparent 60%
+        );
 }
 
 .announcement {
-    padding: 10px 17px;
-    border: 1px solid #438cff55;
+    padding: 11px 20px;
+    border: 1px solid #f5d58a77;
     border-radius: 30px;
-    color: #8dbaff;
+
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(12px);
+
+    color: #ffe4a9;
     font-size: 13px;
     margin-bottom: 32px;
+
+    box-shadow: 0 0 25px #f5d58a20;
 }
 
 h1 {
     font-size: clamp(48px, 8vw, 85px);
     line-height: 1.12;
     letter-spacing: -3px;
+    text-shadow: 0 4px 30px #00000030;
 }
 
 h1 span {
-    color: #5596ff;
+    color: var(--gold);
+    text-shadow: 0 0 30px #f5d58a45;
 }
 
 .hero p {
     max-width: 570px;
     margin-top: 25px;
-    color: #aab6cc;
+    color: #e3eee5;
     font-size: 18px;
     line-height: 1.8;
 }
@@ -109,46 +195,105 @@ h1 span {
 
 .secondary-button {
     padding: 16px 25px;
-    border: 1px solid #ffffff30;
-    border-radius: 9px;
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+
     color: white;
     text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.secondary-button:hover {
+    border-color: var(--gold);
+    box-shadow: 0 0 22px #f5d58a35;
+    transform: translateY(-3px);
 }
 
 .hero-info {
-    color: #71809b;
+    color: #d3e4d7;
     font-size: 12px;
     margin-top: 65px;
 }
 
+/* INTRODUCTION */
+
 .intro {
-    padding: 70px 20px;
+    position: relative;
+    z-index: 1;
+    padding: 85px 20px;
     text-align: center;
-    background: #0b1428;
+
+    background: rgba(7, 37, 27, 0.34);
+    backdrop-filter: blur(18px);
+    border-top: 1px solid var(--glass-border);
 }
 
 .intro h2 {
     font-size: 34px;
+    color: #fff3d4;
 }
 
 .intro p {
-    color: #aab6cc;
+    color: #e0eee4;
     margin-top: 15px;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
+/* FOOTER */
+
 footer {
-    padding: 25px;
+    position: relative;
+    z-index: 1;
+    padding: 30px;
     text-align: center;
-    color: #71809b;
+    color: #e0d9d5;
     font-size: 13px;
+    background: rgba(49, 18, 30, 0.38);
+    border-top: 1px solid var(--glass-border);
 }
+
+/* CLICK GLOW */
+
+.click-glow {
+    position: fixed;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+
+    background: radial-gradient(
+        circle,
+        #ffe7a988 0%,
+        #f5d58a33 35%,
+        transparent 70%
+    );
+
+    transform: translate(-50%, -50%);
+    animation: christmasGlow 0.8s ease-out forwards;
+}
+
+@keyframes christmasGlow {
+    0% {
+        opacity: 1;
+        scale: 0.3;
+    }
+
+    100% {
+        opacity: 0;
+        scale: 2.5;
+    }
+}
+
+/* RESPONSIVE */
 
 @media (max-width: 750px) {
     .navbar {
         height: auto;
         padding: 22px;
-        flex-wrap: wrap;
         gap: 20px;
     }
 
@@ -157,9 +302,26 @@ footer {
         width: 100%;
         overflow-x: auto;
         gap: 20px;
+        padding-bottom: 5px;
     }
 
     h1 {
         letter-spacing: -1.5px;
+    }
+
+    .hero {
+        padding-top: 85px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 }

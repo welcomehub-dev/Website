@@ -4,8 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About | Welcome Hub</title>
-<meta name="description" content="Learn about Welcome Hub, a modern Windows desktop hub designed to bring your apps, tools, and personalization together.">
+<meta name="theme-color" content="#176b43">
+<title>About | WelcomeHub Christmas Edition 2027</title>
+<meta name="description" content="Learn about WelcomeHub, a modern Windows desktop hub designed to bring your apps, tools, and personalization together.">
 
 <style>
 * {
@@ -15,20 +16,19 @@
 }
 
 :root {
-    --bg: #0b1020;
-    --surface: rgba(255,255,255,.055);
-    --border: rgba(255,255,255,.1);
-    --text: #f4f7ff;
-    --muted: #a5b2ca;
+    --gold: #f3d58a;
+    --cream: #fff8e9;
+    --muted: #e4e6d9;
+    --surface: rgba(255,255,255,.10);
+    --border: rgba(255,255,255,.18);
 }
 
 body {
     min-height: 100vh;
     background:
-        radial-gradient(ellipse at 15% 10%, rgba(42,105,220,.2), transparent 45%),
-        radial-gradient(ellipse at 85% 75%, rgba(100,65,220,.14), transparent 45%),
-        var(--bg);
-    color: var(--text);
+        radial-gradient(ellipse at 10% 10%, rgba(255,215,120,.15), transparent 40%),
+        linear-gradient(135deg, #104c34, #176b43 48%, #8e2632);
+    color: var(--cream);
     font-family: "Segoe UI", Arial, sans-serif;
     line-height: 1.6;
 }
@@ -36,6 +36,16 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+}
+
+.christmas-banner {
+    text-align: center;
+    padding: 11px 15px;
+    background: linear-gradient(90deg, #9c2631, #176b43, #9c2631);
+    color: #fff4d4;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
 }
 
 .navbar {
@@ -60,43 +70,47 @@ a {
 .brand-icon {
     width: 42px;
     height: 42px;
-    border-radius: 13px;
-    background: linear-gradient(135deg,#77c8ff,#3977ff);
+    border-radius: 14px;
+    background: linear-gradient(135deg,#f8df9d,#d6a64e);
+    color: #71351e;
     display: grid;
     place-items: center;
     font-size: 23px;
+    box-shadow: 0 0 25px rgba(243,213,138,.2);
 }
 
 .nav-links {
     display: flex;
     gap: 20px;
     flex-wrap: wrap;
+    align-items: center;
     color: var(--muted);
     font-size: 14px;
 }
 
-.nav-links a:hover {
-    color: white;
+.nav-links a:hover,
+.footer a:hover {
+    color: var(--gold);
 }
 
 .container {
     max-width: 1050px;
     margin: auto;
-    padding: 65px 24px 90px;
+    padding: 55px 24px 80px;
 }
 
 .hero {
     text-align: center;
-    margin-bottom: 55px;
+    margin-bottom: 50px;
 }
 
 .badge {
     display: inline-block;
     padding: 7px 16px;
-    border: 1px solid rgba(105,160,255,.25);
-    background: rgba(70,130,255,.12);
+    border: 1px solid rgba(243,213,138,.4);
+    background: rgba(243,213,138,.12);
     border-radius: 50px;
-    color: #9bc4ff;
+    color: var(--gold);
     font-size: 13px;
     margin-bottom: 23px;
 }
@@ -109,7 +123,7 @@ h1 {
 }
 
 .gradient {
-    background: linear-gradient(90deg,#9bd5ff,#72a1ff,#b5a1ff);
+    background: linear-gradient(90deg,#ffe8ad,#f5c96f,#fff4d4);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -130,11 +144,13 @@ h1 {
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     margin-bottom: 22px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.12);
 }
 
 .card h2 {
     font-size: 26px;
     margin-bottom: 14px;
+    color: var(--gold);
 }
 
 .card p {
@@ -152,13 +168,14 @@ h1 {
 .mission-card {
     padding: 25px;
     border-radius: 20px;
-    background: var(--surface);
+    background: rgba(255,255,255,.07);
     border: 1px solid var(--border);
 }
 
 .mission-icon {
     font-size: 28px;
     margin-bottom: 12px;
+    color: var(--gold);
 }
 
 .mission-card h3 {
@@ -182,13 +199,14 @@ h1 {
     text-align: center;
     padding: 22px 15px;
     border-radius: 18px;
-    background: rgba(255,255,255,.035);
+    background: rgba(255,255,255,.07);
     border: 1px solid var(--border);
 }
 
 .value h3 {
     font-size: 17px;
     margin-bottom: 7px;
+    color: var(--gold);
 }
 
 .value p {
@@ -200,8 +218,8 @@ h1 {
     text-align: center;
     padding: 42px 25px;
     border-radius: 25px;
-    background: linear-gradient(135deg,rgba(65,130,255,.16),rgba(125,90,255,.12));
-    border: 1px solid var(--border);
+    background: linear-gradient(135deg,rgba(243,213,138,.15),rgba(165,44,53,.15));
+    border: 1px solid rgba(243,213,138,.3);
     margin-top: 25px;
 }
 
@@ -219,14 +237,15 @@ h1 {
     display: inline-block;
     padding: 14px 25px;
     border-radius: 13px;
-    background: linear-gradient(135deg,#63b6ff,#3975ff);
-    color: white;
-    font-weight: 700;
-    transition: transform .2s;
+    background: linear-gradient(135deg,#f3d58a,#d7a64e);
+    color: #57351d;
+    font-weight: 800;
+    transition: transform .2s, box-shadow .2s;
 }
 
 .button:hover {
     transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
 }
 
 .footer {
@@ -238,16 +257,18 @@ h1 {
 }
 
 .footer a {
-    color: #9bc4ff;
+    color: var(--gold);
 }
 
 @media(max-width:700px) {
     .navbar {
         justify-content: center;
+        text-align: center;
     }
 
     .nav-links {
         justify-content: center;
+        gap: 15px;
     }
 
     .mission,
@@ -256,7 +277,7 @@ h1 {
     }
 
     .container {
-        padding-top: 40px;
+        padding-top: 35px;
     }
 
     .card {
@@ -272,30 +293,35 @@ h1 {
 
 <body>
 
+<div class="christmas-banner">
+    ✦ WELCOMEHUB CHRISTMAS EDITION 2027 · MERRY CHRISTMAS! ✦
+</div>
+
 <nav class="navbar">
     <a href="index.html" class="brand">
-        <div class="brand-icon">⌂</div>
-        Welcome Hub
+        <div class="brand-icon">✦</div>
+        WelcomeHub
     </a>
 
     <div class="nav-links">
         <a href="index.html">Home</a>
         <a href="download.html">Download</a>
         <a href="features.html">Features</a>
-        <a href="faq.html">FAQ</a>
-        <a href="updates.html">Updates</a>
         <a href="about.html">About</a>
+        <a href="updates.html">Updates</a>
+        <a href="faq.html">FAQ</a>
+        <a href="setup.html">Setup</a>
     </div>
 </nav>
 
 <main class="container">
 
     <section class="hero">
-        <div class="badge">✦ Get to know us</div>
+        <div class="badge">🎄 Get to know WelcomeHub</div>
 
         <h1>
             Welcome to<br>
-            <span class="gradient">Welcome Hub.</span>
+            <span class="gradient">WelcomeHub.</span>
         </h1>
 
         <p>
@@ -306,9 +332,9 @@ h1 {
     </section>
 
     <section class="card">
-        <h2>What is Welcome Hub?</h2>
+        <h2>What is WelcomeHub?</h2>
         <p>
-            Welcome Hub is a Windows desktop application that
+            WelcomeHub is a Windows desktop application that
             provides a central place to access your installed
             applications, explore useful Windows features,
             and customize the application's appearance.
@@ -316,7 +342,7 @@ h1 {
         <br>
         <p>
             Instead of navigating through different places
-            to find everyday tools, Welcome Hub brings
+            to find everyday tools, WelcomeHub brings
             everything together in a simple interface.
         </p>
     </section>
@@ -326,7 +352,7 @@ h1 {
         <p>
             We believe that using your computer should feel
             organized, convenient, and enjoyable.
-            Welcome Hub aims to make everyday Windows
+            WelcomeHub aims to make everyday Windows
             navigation easier by putting useful shortcuts
             and customization options in one place.
         </p>
@@ -347,7 +373,7 @@ h1 {
                 <h3>Your experience</h3>
                 <p>
                     Customize the appearance and make
-                    Welcome Hub feel like your own.
+                    WelcomeHub feel like your own.
                 </p>
             </div>
 
@@ -378,20 +404,20 @@ h1 {
     </section>
 
     <section class="cta">
-        <h2>Ready to try Welcome Hub?</h2>
+        <h2>Ready to try WelcomeHub?</h2>
         <p>
             Explore the features and get the latest release.
         </p>
 
         <a href="download.html" class="button">
-            Download Welcome Hub →
+            Download WelcomeHub →
         </a>
     </section>
 
 </main>
 
 <footer class="footer">
-    <p>© 2026 Welcome Hub. Built for a better Windows experience.</p>
+    <p>© 2027 WelcomeHub. Built for a better Windows experience.</p>
 
     <p style="margin-top:10px;">
         <a href="index.html">Home</a> ·
@@ -402,6 +428,8 @@ h1 {
         <a href="about.html">About</a>
     </p>
 </footer>
+
+<script src="script.js?v=christmas2027-4"></script>
 
 </body>
 </html>

@@ -2,14 +2,318 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#176b43">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#176b43">
+<title>Features | WelcomeHub Christmas Edition 2027</title>
+<meta name="description" content="Discover WelcomeHub features. Christmas Edition 2027.">
 
-    <title>Features | WelcomeHub Christmas Edition 2027</title>
-    <meta name="description" content="Discover WelcomeHub features in the Christmas Edition 2027.">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <link rel="stylesheet" href="style.css">
+:root {
+    --gold: #f8d98b;
+    --gold-light: #fff0bd;
+    --white: #fffaf0;
+    --muted: #eadfd1;
+    --glass: rgba(255,255,255,.09);
+    --border: rgba(255,232,185,.24);
+}
+
+body {
+    min-height: 100vh;
+    color: var(--white);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    background:
+        radial-gradient(ellipse at 12% 8%, #28784d 0%, transparent 42%),
+        radial-gradient(ellipse at 90% 85%, #a51e32 0%, transparent 48%),
+        linear-gradient(145deg, #103d2b, #145437 43%, #641d2a 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Christmas banner */
+
+.christmas-banner {
+    text-align: center;
+    padding: 11px 15px;
+    background: linear-gradient(90deg, #9d1c30, #bd2938, #94172c);
+    color: #fff1c8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid #f5d78c55;
+}
+
+/* Navigation */
+
+.navbar {
+    min-height: 82px;
+    padding: 16px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid #ffffff20;
+    background: rgba(8, 39, 27, .32);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 850;
+    color: white;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 23px;
+}
+
+.nav-links a {
+    color: #f2e7d6;
+    font-size: 13px;
+    transition: color .2s;
+}
+
+.nav-links a:hover {
+    color: var(--gold-light);
+}
+
+/* Main content */
+
+.container {
+    max-width: 1120px;
+    margin: auto;
+    padding: 85px 24px 90px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.announcement {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid var(--border);
+    border-radius: 40px;
+    background: rgba(255,255,255,.08);
+    color: var(--gold-light);
+    font-size: 13px;
+    margin-bottom: 27px;
+}
+
+h1 {
+    font-size: clamp(43px, 7vw, 76px);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    margin-bottom: 24px;
+}
+
+h1 span {
+    color: var(--gold);
+    text-shadow: 0 0 30px #f4d38b35;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* Feature cards */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    position: relative;
+    padding: 34px;
+    border-radius: 23px;
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.13),
+        rgba(255,255,255,.045)
+    );
+    border: 1px solid var(--border);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 15px 40px #071e1425;
+    transition: transform .25s, border-color .25s;
+    overflow: hidden;
+}
+
+.feature-card::after {
+    content: "✦";
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: #f8d98b65;
+    font-size: 23px;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    border-color: #f8d98b88;
+}
+
+.feature-icon {
+    width: 61px;
+    height: 61px;
+    border-radius: 19px;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    background: linear-gradient(135deg, #f8d98b30, #ffffff12);
+    border: 1px solid #f8d98b35;
+    margin-bottom: 23px;
+}
+
+.feature-number {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.feature-card h2 {
+    font-size: 24px;
+    margin-bottom: 11px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* Bottom call to action */
+
+.bottom-card {
+    text-align: center;
+    margin-top: 65px;
+    padding: 55px 25px;
+    border-radius: 27px;
+    background:
+        linear-gradient(120deg, #8e1c2d99, #14543799);
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 50px #061b1225;
+    backdrop-filter: blur(15px);
+}
+
+.christmas-tag {
+    color: var(--gold-light);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.bottom-card h2 {
+    font-size: clamp(25px, 4vw, 35px);
+    margin-bottom: 12px;
+}
+
+.bottom-card p {
+    color: var(--muted);
+    margin-bottom: 27px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 27px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ffe5a2, #d6a94f);
+    color: #492c12;
+    font-weight: 800;
+    box-shadow: 0 7px 25px #e6bd6340;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px #e6bd6360;
+}
+
+/* Footer */
+
+.footer {
+    padding: 30px 20px;
+    text-align: center;
+    color: #e5d8c8;
+    font-size: 13px;
+    border-top: 1px solid #ffffff20;
+    background: rgba(5, 25, 17, .2);
+}
+
+.footer p + p {
+    margin-top: 10px;
+}
+
+.footer a {
+    color: var(--gold-light);
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media(max-width: 750px) {
+    .navbar {
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding-top: 55px;
+    }
+
+    h1 {
+        letter-spacing: -1px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -18,12 +322,10 @@
     🎄 WELCOMEHUB CHRISTMAS EDITION 2027 · MERRY CHRISTMAS! 🎄
 </div>
 
-<nav class="navbar">
-    <a href="index.html" class="logo">
-        WelcomeHub <span>✦</span>
-    </a>
+<header class="navbar">
+    <a href="index.html" class="logo">WelcomeHub <span>✦</span></a>
 
-    <nav>
+    <nav class="nav-links">
         <a href="index.html">Home</a>
         <a href="download.html">Download</a>
         <a href="features.html">Features</a>
@@ -32,9 +334,9 @@
         <a href="faq.html">FAQ</a>
         <a href="setup.html">Setup</a>
     </nav>
-</nav>
+</header>
 
-<main class="features-page">
+<main class="container">
 
     <section class="hero">
         <div class="announcement">
@@ -70,9 +372,8 @@
             <span class="feature-number">FEATURE 02</span>
             <h2>App Library</h2>
             <p>
-                Discover your installed applications in one searchable
-                library. Find your apps and launch them without
-                searching through menus.
+                Discover your installed applications in one searchable library.
+                Find your apps and launch them without searching through menus.
             </p>
         </article>
 
@@ -92,8 +393,7 @@
             <h2>Personalize</h2>
             <p>
                 Make WelcomeHub feel like yours. Change its theme,
-                choose accent colors, adjust the background, or
-                restore defaults.
+                choose accent colors, adjust the background, or restore defaults.
             </p>
         </article>
 
@@ -101,28 +401,22 @@
 
     <section class="bottom-card">
         <div class="christmas-tag">🎅 A little Christmas magic</div>
-
         <h2>Ready to explore WelcomeHub?</h2>
+        <p>Get the app and bring your Windows experience together.</p>
 
-        <p>
-            Get the app and bring your Windows experience together.
-        </p>
-
-        <a href="download.html" class="primary-button">
+        <a href="download.html" class="button">
             Download WelcomeHub →
         </a>
     </section>
 
 </main>
 
-<footer>
+<footer class="footer">
     <p>© 2027 WelcomeHub. Built for a better Windows experience.</p>
-
     <p>
         <a href="index.html">Home</a> ·
         <a href="download.html">Download</a> ·
-        <a href="features.html">Features</a> ·
-        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
     </p>
 </footer>
 

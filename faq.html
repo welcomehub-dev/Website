@@ -15,21 +15,20 @@
 }
 
 :root {
-    --bg: #0b1020;
-    --surface: rgba(255,255,255,.055);
-    --border: rgba(255,255,255,.1);
-    --text: #f4f7ff;
-    --muted: #a5b2ca;
-    --blue: #66aaff;
+    --gold: #f3cf83;
+    --cream: #fff7e8;
+    --muted: #e4d8c6;
+    --surface: rgba(255,255,255,.09);
+    --border: rgba(255,255,255,.17);
 }
 
 body {
     min-height: 100vh;
     background:
-        radial-gradient(ellipse at 15% 10%, rgba(42,105,220,.2), transparent 45%),
-        radial-gradient(ellipse at 85% 75%, rgba(100,65,220,.14), transparent 45%),
-        var(--bg);
-    color: var(--text);
+        radial-gradient(ellipse at 12% 8%, rgba(35,130,77,.55), transparent 45%),
+        radial-gradient(ellipse at 88% 75%, rgba(170,38,48,.45), transparent 45%),
+        linear-gradient(135deg, #102f23, #174b32 48%, #641e2a);
+    color: var(--cream);
     font-family: "Segoe UI", Arial, sans-serif;
     line-height: 1.6;
 }
@@ -37,6 +36,17 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+}
+
+.christmas-banner {
+    padding: 11px 20px;
+    text-align: center;
+    color: #ffe8ad;
+    background: rgba(120,25,37,.55);
+    border-bottom: 1px solid rgba(255,255,255,.12);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
 }
 
 .navbar {
@@ -62,7 +72,8 @@ a {
     width: 42px;
     height: 42px;
     border-radius: 13px;
-    background: linear-gradient(135deg,#77c8ff,#3977ff);
+    background: linear-gradient(135deg,#f8df9b,#dcae55);
+    color: #542b19;
     display: grid;
     place-items: center;
     font-size: 23px;
@@ -70,19 +81,20 @@ a {
 
 .nav-links {
     display: flex;
-    gap: 23px;
+    gap: 20px;
     color: var(--muted);
     font-size: 14px;
+    flex-wrap: wrap;
 }
 
 .nav-links a:hover {
-    color: white;
+    color: var(--gold);
 }
 
 .container {
     max-width: 900px;
     margin: auto;
-    padding: 65px 24px 90px;
+    padding: 55px 24px 90px;
 }
 
 .hero {
@@ -93,10 +105,10 @@ a {
 .badge {
     display: inline-block;
     padding: 7px 16px;
-    border: 1px solid rgba(105,160,255,.25);
-    background: rgba(70,130,255,.12);
+    border: 1px solid rgba(243,207,131,.35);
+    background: rgba(243,207,131,.12);
     border-radius: 50px;
-    color: #9bc4ff;
+    color: var(--gold);
     font-size: 13px;
     margin-bottom: 23px;
 }
@@ -109,7 +121,7 @@ h1 {
 }
 
 .gradient {
-    background: linear-gradient(90deg,#9bd5ff,#72a1ff,#b5a1ff);
+    background: linear-gradient(90deg,#ffe6a5,#e6b85f,#fff1cf);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -132,6 +144,12 @@ h1 {
     overflow: hidden;
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
+    transition: border-color .2s, background .2s;
+}
+
+.faq-item[open] {
+    border-color: rgba(243,207,131,.4);
+    background: rgba(255,255,255,.12);
 }
 
 .faq-item summary {
@@ -153,7 +171,7 @@ h1 {
 .faq-item summary::after {
     content: "+";
     font-size: 23px;
-    color: #83baff;
+    color: var(--gold);
     transition: transform .2s;
 }
 
@@ -162,7 +180,7 @@ h1 {
 }
 
 .faq-item summary:hover {
-    color: #9bc4ff;
+    color: var(--gold);
 }
 
 .answer {
@@ -186,24 +204,36 @@ h1 {
 }
 
 .answer strong {
-    color: #f4f7ff;
+    color: var(--cream);
 }
 
 .code {
     display: inline-block;
     padding: 4px 9px;
-    background: rgba(90,145,255,.14);
-    color: #a8ceff;
+    background: rgba(243,207,131,.14);
+    color: var(--gold);
     border-radius: 7px;
     font-family: Consolas, monospace;
 }
 
 .note {
     padding: 14px 16px;
-    background: rgba(70,130,255,.1);
-    border-left: 3px solid #68aaff;
+    background: rgba(243,207,131,.1);
+    border-left: 3px solid var(--gold);
     border-radius: 9px;
     margin-top: 14px;
+}
+
+.note strong {
+    color: var(--gold);
+}
+
+.answer a {
+    color: var(--gold);
+}
+
+.answer a:hover {
+    text-decoration: underline;
 }
 
 .footer {
@@ -215,7 +245,11 @@ h1 {
 }
 
 .footer a {
-    color: #9bc4ff;
+    color: var(--gold);
+}
+
+.footer a:hover {
+    color: white;
 }
 
 @media(max-width:700px) {
@@ -225,7 +259,7 @@ h1 {
 
     .nav-links {
         justify-content: center;
-        flex-wrap: wrap;
+        gap: 14px;
     }
 
     .container {
@@ -235,15 +269,27 @@ h1 {
     h1 {
         letter-spacing: -1px;
     }
+
+    .faq-item summary {
+        padding: 19px;
+    }
+
+    .answer {
+        padding: 0 19px 20px;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<div class="christmas-banner">
+    🎄 WELCOMEHUB CHRISTMAS EDITION 2027 · MERRY CHRISTMAS! 🎅
+</div>
+
 <nav class="navbar">
     <a href="index.html" class="brand">
-        <div class="brand-icon">⌂</div>
+        <div class="brand-icon">✦</div>
         Welcome Hub
     </a>
 
@@ -251,14 +297,17 @@ h1 {
         <a href="index.html">Home</a>
         <a href="download.html">Download</a>
         <a href="features.html">Features</a>
+        <a href="about.html">About</a>
+        <a href="updates.html">Updates</a>
         <a href="faq.html">FAQ</a>
+        <a href="setup.html">Setup</a>
     </div>
 </nav>
 
 <main class="container">
 
     <section class="hero">
-        <div class="badge">✦ Help Center</div>
+        <div class="badge">✦ Help Center 🎁</div>
 
         <h1>
             Frequently asked<br>
@@ -296,9 +345,7 @@ h1 {
                     the file to launch the application.
                 </p>
                 <p>
-                    <a href="download.html" style="color:#9bc4ff;">
-                        Go to Download →
-                    </a>
+                    <a href="download.html">Go to Download →</a>
                 </p>
             </div>
         </details>
@@ -400,6 +447,9 @@ h1 {
                     Download the newest executable when an update
                     becomes available.
                 </p>
+                <p>
+                    <a href="download.html">Visit the Download page →</a>
+                </p>
             </div>
         </details>
 
@@ -431,14 +481,17 @@ h1 {
 </main>
 
 <footer class="footer">
-    <p>© 2026 Welcome Hub. Built for a better Windows experience.</p>
+    <p>© 2027 Welcome Hub. Built for a better Windows experience.</p>
     <p style="margin-top:10px;">
         <a href="index.html">Home</a> ·
         <a href="download.html">Download</a> ·
         <a href="features.html">Features</a> ·
+        <a href="about.html">About</a> ·
+        <a href="updates.html">Updates</a> ·
         <a href="faq.html">FAQ</a>
     </p>
 </footer>
 
+<script src="script.js?v=christmas2027-4"></script>
 </body>
 </html>
